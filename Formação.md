@@ -1,7 +1,13 @@
 **Formação**
 
 [AWS 2018 - 08 - VPC basico](https://www.youtube.com/watch?v=1Cz3Rjnx_m4) <br>
+[AWS criando sua própria VPC](https://www.youtube.com/watch?v=mB8lZyEviNc) <br>
+[Arquitectura de redes en Amazon Web Services](https://www.youtube.com/watch?v=VEoAbeJCwHc) <br>
+[Especial VPC: Subnets, rutas e Internet Gateways](https://www.youtube.com/watch?v=0iMWuPRMwOk&list=PLfW3im2fiA7VW56DT8O3Ze7CB9nKRJUGs) <br>
 [[AWS Webinars] Criando e conectando seu datacenter virtual](https://www.youtube.com/watch?v=M7jILvo3HOU) <br>
 [AWS VPC Masterclass Webinar (2018) - Part 1](https://www.youtube.com/watch?v=LX5lHYGFcnA) <br>
 [AWS Site To Site VPN - New video with improved steps (Part 1)](https://www.youtube.com/watch?v=5YvcyBecQts) <br>
+
+[AWS VPC Masterclass Webinar (2018) - Part 1](https://www.youtube.com/watch?v=LX5lHYGFcnA) <br>
+[AWS MasterClass: Networking & Virtual Private Cloud (VPC)](https://www.udemy.com/course/aws-masterclass-deep-dive-aws-virtual-private-cloud-vpc/) <br>
 []() <br>
