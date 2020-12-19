@@ -1,6 +1,6 @@
 **Formação**
 
-[AWS 2018 - 08 - VPC basico](https://www.youtube.com/watch?v=1Cz3Rjnx_m4) <br>
+[AWS 2018 - 08 - VPC basico](https://www.youtube.com/watch?v=1Cz3Rjnx_m4) - ... <br>
 [AWS criando sua própria VPC](https://www.youtube.com/watch?v=mB8lZyEviNc) <br>
 [Arquitectura de redes en Amazon Web Services](https://www.youtube.com/watch?v=VEoAbeJCwHc) <br>
 [Especial VPC: Subnets, rutas e Internet Gateways](https://www.youtube.com/watch?v=0iMWuPRMwOk&list=PLfW3im2fiA7VW56DT8O3Ze7CB9nKRJUGs) <br>
