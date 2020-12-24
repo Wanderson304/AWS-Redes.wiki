@@ -8,6 +8,7 @@
 [Especial VPC: Subnets, rutas e Internet Gateways](https://www.youtube.com/watch?v=0iMWuPRMwOk&list=PLfW3im2fiA7VW56DT8O3Ze7CB9nKRJUGs) - OK<br>
 [[AWS Webinars] Criando e conectando seu datacenter virtual](https://www.youtube.com/watch?v=M7jILvo3HOU) - OK<br>
 
+[Introducción al curso (Redes en Azure)](https://www.youtube.com/watch?v=2839dEa6pF0&list=PLWDmZWXFtqIqh2Hzh_Z3tzUvA-UjOODTD) <br>
 [AWS VPC Masterclass Webinar (2018) - Part 1](https://www.youtube.com/watch?v=LX5lHYGFcnA) <br>
 [AWS MasterClass: Networking & Virtual Private Cloud (VPC)](https://www.udemy.com/course/aws-masterclass-deep-dive-aws-virtual-private-cloud-vpc/) <br>
 [Networking & Content Delivery](https://www.youtube.com/watch?v=-WXpGiGO9z4&list=PL5bUlblGfe0KRLX7dKP2FGMsyn21z9nj8) <br>
