@@ -1,5 +1,7 @@
 **Formação**
 
+[Doc Redes Azure](https://docs.microsoft.com/pt-br/azure/networking/) <br>
+
 [AWS 2018 - 08 - VPC basico](https://www.youtube.com/watch?v=1Cz3Rjnx_m4) - OK <br>
 [VPC´s na Nuvem da AWS](https://www.youtube.com/watch?v=Qw7NWssyl8Y) - OK<br>
 [AWS criando sua própria VPC](https://www.youtube.com/watch?v=mB8lZyEviNc) - OK <br>
