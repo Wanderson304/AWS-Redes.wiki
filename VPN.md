@@ -9,3 +9,7 @@
 [COMO CRIAR UMA VPN SITE TO SITE ENTRE AZURE E A AWS](https://www.youtube.com/watch?v=oVBo79LQtP0)  - [[TOP]]<br>
 
 Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
+
+**Outros**
+
+[COMO CRIAR UMA VPN SITE TO SITE ENTRE AZURE E A AWS](https://www.youtube.com/watch?v=oVBo79LQtP0&list=PLt4mNpLLcUVz3in1U4JxScP65ns1AhdoH&index=6) <br>
