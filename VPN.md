@@ -2,7 +2,7 @@
 
 [Doc VPN]() <br>
 
-[Como criar uma VPN em alta disponibilidade na AWS: guia passo a passo](https://www.youtube.com/watch?v=kTzrdRzdfTE) <br>
+[Como criar uma VPN em alta disponibilidade na AWS: guia passo a passo](https://www.youtube.com/watch?v=kTzrdRzdfTE) - [[TOP]]<br>
 [Aprenda Aqui como Conectar Seu Datacenter Com Cloud Aws](https://www.youtube.com/watch?v=-C9mwejA4oA) <br>
 [AWS Site to Site VPN Configuration-Theory and Demo-Hindi/Urdu | Lec-99 | AWS Real time Project](https://www.youtube.com/watch?v=qGpMQIzGw_w) - [[ TOP]]<br>
 [SITE TO SITE VPN | VIRTUAL PRIVATE GATEWAY | TRANSIT GATEWAY | ACCELERATED SITE TO SITE VPN](https://www.youtube.com/watch?v=d_KKt5Q2aTQ) <br>
