@@ -1,5 +1,7 @@
 **Route Table**
 
+[Doc Configurar tabelas de rotas](https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/VPC_Route_Tables.html) <br>
+
 [AWS - VPC, Subnets, Route Tables, Internet & NAT Gateways | Concept | Detail Demo](https://www.youtube.com/watch?v=OkfBJOW4KU8) - OK <br>
 [AWS Subnets Gateways Route Tables - from AWS Cloud Practitioner Essentials](https://www.youtube.com/watch?v=w-IaVUa2xjk) <br>
 []() <br>
