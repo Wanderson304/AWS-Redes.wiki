@@ -1,6 +1,6 @@
 **VPN**
 
-[Doc VPN]() <br>
+[Doc VPN](https://docs.aws.amazon.com/vpn/latest/s2svpn/VPC_VPN.html) <br>
 
 [Como criar uma VPN em alta disponibilidade na AWS: guia passo a passo](https://www.youtube.com/watch?v=kTzrdRzdfTE) - [[TOP]]<br>
 [Aprenda Aqui como Conectar Seu Datacenter Com Cloud Aws](https://www.youtube.com/watch?v=-C9mwejA4oA) <br>
